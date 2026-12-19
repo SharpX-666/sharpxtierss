@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090912"><title>SHARPX — Minecraft Tiers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">S</span><span>SHARP<span class="accent">X</span><small>COMMUNITY NETWORK</small></span></a>
+  <nav id="nav">
+    <a class="navlink active" href="#home">الرئيسية</a>
+    <a class="navlink" href="#tiers">Tiers</a>
+    <a class="navlink" href="#bot">Discord Bot</a>
+    <a class="navlink" href="#events">Events</a>
+    <a class="navlink" href="#minecraft">Minecraft</a>
+  </nav>
+  <a class="nav-cta" id="topInvite" href="#" target="_blank">إضافة البوت ↗</a>
+  <button class="menu" id="menu" aria-label="القائمة">☰</button>
+</header>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy"><div class="eyebrow"><i></i> THE NEXT LEVEL OF COMPETITIVE MINECRAFT</div>
+    <h1>PROVE YOUR<br><span class="gradient">SKILL.</span><br>CLAIM YOUR TIER.</h1>
+    <p>منصة SHARPX للاعبين التنافسيين. اعرف تصنيفك، تابع نتائجك، وشارك في أقوى الفعاليات.</p>
+    <div class="actions"><a class="btn primary" href="#tiers">استكشف التيرات <b>↙</b></a><a class="btn secondary" id="heroInvite" href="#" target="_blank">أضف البوت إلى سيرفرك</a></div>
+    <div class="hero-stats"><div><strong id="statPlayers">—</strong><span>PLAYERS RANKED</span></div><div><strong id="statEvents">—</strong><span>EVENTS</span></div><div><strong>1.21.11</strong><span>MINECRAFT</span></div></div>
+  </div>
+  <div class="hero-art"><div class="ring ring1"></div><div class="ring ring2"></div><div class="rank-card"><div class="rank-top"><span>SHARPX RANK</span><span class="live-dot">● LIVE DATA</span></div><div class="rank-emblem">✦</div><div class="rank-name">HT1</div><div class="rank-caption">TOP TIER PLAYER</div><div class="rank-line"></div><div class="rank-bottom"><span>CRYSTAL</span><b>60 PTS</b></div></div><div class="floating f1">⚔️ SWORD</div><div class="floating f2">💎 CRYSTAL</div></div>
+</section>
+<section class="section intro"><div><div class="eyebrow">BUILT FOR COMPETITION</div><h2>كل شيء للاعب<br><span class="accent">التنافسي.</span></h2></div><p>نظام تيرات واضح، نتائج اختبارات موثوقة، فعاليات مجتمعية، وسيرفرات Minecraft في مكان واحد.</p></section>
+<section class="section" id="tiers"><div class="section-head"><div><div class="eyebrow">PLAYER RANKING SYSTEM</div><h2>PLAYER <span class="accent">TIERS</span></h2><p>تصنيفات اللاعبين حسب أوضاع اللعب والنقاط المسجلة في البوت.</p></div><span class="section-index">01 / TIERS</span></div>
+<div class="toolbar"><input id="playerSearch" placeholder="ابحث عن لاعب..." autocomplete="off"><select id="guildSelect"><option value="">اختيار سيرفر الديسكورد</option></select><select id="modeSelect"><option value="">كل الأوضاع</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>PLAYER</th><th>BEST TIER</th><th>POINTS</th><th>MODES</th></tr></thead><tbody id="tierRows"><tr><td colspan="5" class="empty">جاري تحميل بيانات التيرات...</td></tr></tbody></table></div>
+<div class="tier-scale"><span>HT1</span><span>LT1</span><span>HT2</span><span>LT2</span><span>HT3</span><span>LT3</span><span>HT4</span><span>LT4</span><span>HT5</span><span>LT5</span></div>
+</section>
+<section class="section bot-section" id="bot"><div class="bot-box"><div class="bot-orb">⌘</div><div><div class="eyebrow">POWERED BY SHARPX BOT</div><h2>YOUR SERVER.<br><span class="accent">OUR SYSTEM.</span></h2><p>أضف بوت SHARPX إلى سيرفرك واستعمل نظام التيرات والاختبارات والفعاليات وأدوات الإدارة.</p><div class="bot-features"><span>✓ Tier Tests</span><span>✓ Leaderboards</span><span>✓ Events</span><span>✓ Moderation</span></div><a class="btn primary" id="botInvite" href="#" target="_blank">ADD TO DISCORD ↗</a></div></div></section>
+<section class="section" id="events"><div class="section-head"><div><div class="eyebrow">COMMUNITY COMPETITIONS</div><h2>UPCOMING <span class="accent">EVENTS</span></h2><p>تابع البطولات والفعاليات المنشورة من بوت SHARPX.</p></div><span class="section-index">02 / EVENTS</span></div><div class="event-grid" id="eventGrid"><div class="empty">جاري تحميل الفعاليات...</div></div></section>
+<section class="section" id="minecraft"><div class="section-head"><div><div class="eyebrow">JOIN THE WORLD</div><h2>MINECRAFT <span class="accent">HUB</span></h2><p>تحميل المود والدخول إلى سيرفرات مجتمع SHARPX.</p></div><span class="section-index">03 / MINECRAFT</span></div>
+<div class="minecraft-grid"><div class="mod-card"><div class="mod-icon">⬡</div><div class="eyebrow">CLIENT MODIFICATION</div><h3 id="modName">SHARPX Minecraft Mod</h3><p>مود المجتمع الرسمي. تفاصيل الإصدار ومتطلبات التشغيل تظهر هنا.</p><div class="mod-meta"><span id="modVersion">Version 1.21.11</span><span id="modLoader">Fabric</span></div><a class="btn primary disabled" id="modDownload" href="#" target="_blank">DOWNLOAD MOD</a><small id="modNote">رابط التحميل سيُضاف قريباً.</small></div><div class="servers"><div class="server-head"><div><div class="eyebrow">MULTIPLAYER NETWORK</div><h3>SERVER IPs</h3></div><span class="live-dot">● SERVER LIST</span></div><div id="serverList"></div></div></div>
+</section>
+<footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SHARP<span class="accent">X</span><small>COMMUNITY NETWORK</small></span></a><span>© 2026 SHARPX. ALL RIGHTS RESERVED.</span><a href="#home">BACK TO TOP ↑</a></footer>
+</main><div class="toast" id="toast">تم النسخ!</div><script src="/app.js"></script>
+</body></html>
