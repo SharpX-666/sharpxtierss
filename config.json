@@ -1,0 +1,26 @@
+{
+  "brand": "SHARPX",
+  "tagline": "Minecraft Tiers • Events • Community",
+  "discordInvite": "https://discord.gg/PUT_INVITE_HERE",
+  "modName": "SHARPX Minecraft Mod",
+  "modVersion": "1.21.11",
+  "modLoader": "Fabric",
+  "modDownloadUrl": "",
+  "servers": [
+    {
+      "name": "SHARPX SMP",
+      "edition": "Java",
+      "version": "1.21.11",
+      "ip": "ADD-SERVER-IP-HERE",
+      "status": "Coming soon"
+    },
+    {
+      "name": "SHARPX Practice",
+      "edition": "Java",
+      "version": "1.21.11",
+      "ip": "ADD-SERVER-IP-HERE",
+      "status": "Coming soon"
+    }
+  ],
+  "guilds": []
+}
